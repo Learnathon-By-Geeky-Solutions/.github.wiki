@@ -5,3 +5,4 @@
   - [Soft Skills](Soft-Skills)
 - [Useful Tools](Useful-Tools) 
 - [Best Practices](Best-Practices) 
+- [Licensing Guidelines](Licensing-Guidelines) 
