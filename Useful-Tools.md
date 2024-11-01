@@ -110,11 +110,13 @@ Below are recommended tools, IDEs, and plugins organized by tech stack. We've in
 <details>
 <summary><strong>Project Management Tools</strong></summary>
 
-| **Tool**         | **Description**                                                                                       | **Link**                                                   | **Icon**                                                                                       |
-|------------------|-------------------------------------------------------------------------------------------------------|------------------------------------------------------------|------------------------------------------------------------------------------------------------|
-| **Trello**       | Visual project management tool with boards, lists, and cards, free for small teams and personal use. | [Get Started](https://trello.com/)                         | <img src="https://trello.com/favicon.ico" alt="Trello" width="24" height="24"/>                                                      |
-| **Notion**       | A flexible workspace for notes, project tracking, and collaboration.                                 | [Get Started](https://www.notion.so/)                      | <img src="https://www.notion.so/favicon.ico" alt="Notion" width="24" height="24"/>                                                  |
-| **GitHub Projects** | Integrated project management within GitHub, perfect for developers.                             | [Get Started](https://github.com/features/project-management) | <img src="https://github.githubassets.com/favicons/favicon.svg" alt="GitHub" width="24" height="24"/>                                |
+| **Tool**                                                                 | **Description**                                                                                     | **Link**                                                   |
+|--------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------|------------------------------------------------------------|
+| <img src="https://trello.com/favicon.ico" alt="Trello" width="24" height="24"/> **Trello**          | Visual project management tool with boards, lists, and cards, free for small teams and personal use. | [Get Started](https://trello.com/)                         |
+| <img src="https://upload.wikimedia.org/wikipedia/commons/4/45/Notion_app_logo.png" alt="Notion" width="24" height="24"/> **Notion**          | A flexible workspace for notes, project tracking, and collaboration.                                | [Get Started](https://www.notion.so/)                      |
+| <img src="https://github.githubassets.com/favicons/favicon.svg" alt="GitHub" width="24" height="24"/> **GitHub Projects** | Integrated project management within GitHub, perfect for developers.                                | [Get Started](https://github.com/features/project-management) |
+| <img src="https://www.openproject.org/favicon.ico" alt="OpenProject" width="24" height="24"/> **OpenProject**     | Open-source project management software for planning, tracking, and collaboration.                   | [Get Started](https://www.openproject.org/)                |
+| <img src="https://miro.com/favicon.ico" alt="Miro" width="24" height="24"/> **Miro**            | Collaborative digital whiteboard for brainstorming and project planning.                            | [Get Started](https://miro.com/)                           |
 
 </details>
 
