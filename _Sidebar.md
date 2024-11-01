@@ -1,4 +1,5 @@
 - [Home](Home)
+- [Communication Policy](Communication-Policy)
 - [Grading Policy Overview](Grading-Policy-Overview)
   - [Sonar Cloud](Sonar-Cloud)
   - [Discord Activity](Discord-Activity)
