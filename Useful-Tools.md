@@ -2,10 +2,10 @@
 
 Below are recommended tools, IDEs, and plugins organized by tech stack. We've included links for easy access, focusing on free and open-source options to ensure accessibility for all participants. Each table is collapsible for easy navigation.
 
----
+## IDEs and Code Editors
 
 <details>
-<summary><strong>General IDEs and Code Editors</strong></summary>
+<summary><strong>Generics</strong></summary>
 
 | **Tool**           | **Description**                                                                                     | **Link**                                                   | **Icon**                                                                                       |
 |--------------------|-----------------------------------------------------------------------------------------------------|------------------------------------------------------------|------------------------------------------------------------------------------------------------|
@@ -15,7 +15,7 @@ Below are recommended tools, IDEs, and plugins organized by tech stack. We've in
 
 </details>
 
----
+
 
 <details>
 <summary><strong>MERN Stack</strong></summary>
@@ -29,7 +29,7 @@ Below are recommended tools, IDEs, and plugins organized by tech stack. We've in
 
 </details>
 
----
+
 
 <details>
 <summary><strong>Unity</strong></summary>
@@ -42,7 +42,7 @@ Below are recommended tools, IDEs, and plugins organized by tech stack. We've in
 
 </details>
 
----
+
 
 <details>
 <summary><strong>Flutter & React Native</strong></summary>
@@ -54,7 +54,7 @@ Below are recommended tools, IDEs, and plugins organized by tech stack. We've in
 
 </details>
 
----
+
 
 <details>
 <summary><strong>Java</strong></summary>
@@ -66,7 +66,7 @@ Below are recommended tools, IDEs, and plugins organized by tech stack. We've in
 
 </details>
 
----
+
 
 <details>
 <summary><strong>PHP</strong></summary>
@@ -78,7 +78,7 @@ Below are recommended tools, IDEs, and plugins organized by tech stack. We've in
 
 </details>
 
----
+
 
 <details>
 <summary><strong>Python</strong></summary>
@@ -91,7 +91,7 @@ Below are recommended tools, IDEs, and plugins organized by tech stack. We've in
 
 </details>
 
----
+
 
 <details>
 <summary><strong>.NET</strong></summary>
@@ -103,7 +103,7 @@ Below are recommended tools, IDEs, and plugins organized by tech stack. We've in
 
 </details>
 
----
+
 
 ## Project Management Tools
 
@@ -118,6 +118,6 @@ Below are recommended tools, IDEs, and plugins organized by tech stack. We've in
 
 </details>
 
----
+
 
 Using the right tools will enhance your productivity and learning experience at Learnathon. Explore, experiment, and find what works best for you!
