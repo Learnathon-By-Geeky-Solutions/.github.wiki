@@ -7,11 +7,12 @@ Below are recommended tools, IDEs, and plugins organized by tech stack. We've in
 <details>
 <summary><strong>Generics</strong></summary>
 
-| **Tool**           | **Description**                                                                                     | **Link**                                                   | **Icon**                                                                                       |
-|--------------------|-----------------------------------------------------------------------------------------------------|------------------------------------------------------------|------------------------------------------------------------------------------------------------|
-| **VS Code**        | A powerful, lightweight, open-source IDE with extensive plugin support.                             | [Download](https://code.visualstudio.com/)                 | <img src="https://code.visualstudio.com/favicon.ico" alt="VS Code" width="24" height="24"/>    |
-| **Atom**           | A customizable, free code editor suitable for web development.                                      | [Download](https://atom.io/)                               | <img src="https://upload.wikimedia.org/wikipedia/commons/8/80/Atom_editor_logo.svg" alt="Atom" width="24" height="24"/>              |
-| **Brackets**       | An open-source editor with a live preview feature for web development.                              | [Download](http://brackets.io/)                            | <img src="https://upload.wikimedia.org/wikipedia/commons/4/4c/Brackets_Icon.png" alt="Brackets" width="24" height="24"/>             |
+| **Tool**                                                         | **Description**                                                                                     | **Link**                                                   |
+|------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------|------------------------------------------------------------|
+| <img src="https://code.visualstudio.com/favicon.ico" alt="VS Code" width="24" height="24"/> **VS Code**        | A powerful, lightweight, open-source IDE with extensive plugin support.                             | [Download](https://code.visualstudio.com/)                 |
+| <img src="https://upload.wikimedia.org/wikipedia/commons/8/80/Atom_editor_logo.svg" alt="Atom" width="24" height="24"/> **Atom**           | A customizable, free code editor suitable for web development.                                      | [Download](https://atom.io/)                               |
+| <img src="https://brackets.io/favicon.ico" alt="Brackets" width="24" height="24"/> **Brackets**       | An open-source editor with a live preview feature for web development.                              | [Download](http://brackets.io/)                            |
+
 
 </details>
 
@@ -20,12 +21,12 @@ Below are recommended tools, IDEs, and plugins organized by tech stack. We've in
 <details>
 <summary><strong>MERN Stack</strong></summary>
 
-| **Tool**           | **Description**                                                                                     | **Link**                                                   | **Icon**                                                                                       |
-|--------------------|-----------------------------------------------------------------------------------------------------|------------------------------------------------------------|------------------------------------------------------------------------------------------------|
-| **VS Code**        | IDE with extensions for JavaScript, Node.js, and React development.                                | [Download](https://code.visualstudio.com/)                 | <img src="https://code.visualstudio.com/favicon.ico" alt="VS Code" width="24" height="24"/>    |
-| **MongoDB Compass** | A graphical interface for MongoDB to view and analyze data.                                       | [Download](https://www.mongodb.com/try/download/compass)   | <img src="https://www.mongodb.com/assets/images/global/favicon.ico" alt="MongoDB" width="24" height="24"/>                           |
-| **Postman**        | An API testing tool, useful for testing APIs in Express apps.                                      | [Download](https://www.postman.com/downloads/)             | <img src="https://www.postman.com/favicon-32x32.png" alt="Postman" width="24" height="24"/>                                          |
-| **Robo 3T**        | A free MongoDB GUI that is useful for managing MongoDB databases.                                   | [Download](https://robomongo.org/)                         | <img src="https://robomongo.org/static/favicon.ico" alt="Robo 3T" width="24" height="24"/>                                           |
+| **Tool**                                                                 | **Description**                                                                                     | **Link**                                                   |
+|--------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------|------------------------------------------------------------|
+| <img src="https://code.visualstudio.com/favicon.ico" alt="VS Code" width="24" height="24"/> **VS Code**        | IDE with extensions for JavaScript, Node.js, and React development.                                | [Download](https://code.visualstudio.com/)                 |
+| <img src="https://www.mongodb.com/assets/images/global/favicon.ico" alt="MongoDB" width="24" height="24"/> **MongoDB Compass** | A graphical interface for MongoDB to view and analyze data.                                       | [Download](https://www.mongodb.com/try/download/compass)   |
+| <img src="https://voyager.postman.com/logo/postman-logo-icon-orange.svg" alt="Postman" width="24" height="24"/> **Postman**        | An API testing tool, useful for testing APIs in Express apps.                                      | [Download](https://www.postman.com/downloads/)             |
+| <img src="https://robomongo.org/static/favicon.ico" alt="Robo 3T" width="24" height="24"/> **Robo 3T**        | A free MongoDB GUI that is useful for managing MongoDB databases.                                   | [Download](https://robomongo.org/)                         |
 
 </details>
 
@@ -34,11 +35,11 @@ Below are recommended tools, IDEs, and plugins organized by tech stack. We've in
 <details>
 <summary><strong>Unity</strong></summary>
 
-| **Tool**                  | **Description**                                                                                     | **Link**                                                   | **Icon**                                                                                       |
-|---------------------------|-----------------------------------------------------------------------------------------------------|------------------------------------------------------------|------------------------------------------------------------------------------------------------|
-| **Unity Hub**             | The official launcher for Unity with access to different Unity versions and projects.               | [Download](https://unity.com/download)                     | <img src="https://unity3d.com/profiles/unity3d/themes/unity/images/favicon.6a7435cda9b2.ico" alt="Unity" width="24" height="24"/>    |
-| **Rider (Student License)** | A powerful IDE by JetBrains, free for students, especially for Unity and C# development.         | [Download](https://www.jetbrains.com/rider/download/)      | <img src="https://www.jetbrains.com/favicon.ico" alt="Rider" width="24" height="24"/>                                                |
-| **VS Code with Unity Debugger** | A free setup for Unity development using Visual Studio Code.                              | [Download](https://marketplace.visualstudio.com/items?itemName=Unity.unity-debug) | <img src="https://code.visualstudio.com/favicon.ico" alt="VS Code" width="24" height="24"/>                                          |
+| **Tool**                                                                  | **Description**                                                                                     | **Link**                                                   |
+|---------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------|------------------------------------------------------------|
+| <img src="https://unity3d.com/favicon.ico" alt="Unity Hub" width="24" height="24"/> **Unity Hub**             | The official launcher for Unity with access to different Unity versions and projects.               | [Download](https://unity.com/download)                     |
+| <img src="https://www.jetbrains.com/favicon.ico" alt="Rider" width="24" height="24"/> **Rider (Student License)** | A powerful IDE by JetBrains, free for students, especially for Unity and C# development.         | [Download](https://www.jetbrains.com/rider/download/)      |
+| <img src="https://code.visualstudio.com/favicon.ico" alt="VS Code" width="24" height="24"/> **VS Code with Unity Debugger** | A free setup for Unity development using Visual Studio Code.                                       | [Download](https://marketplace.visualstudio.com/items?itemName=Unity.unity-debug) |
 
 </details>
 
@@ -47,10 +48,11 @@ Below are recommended tools, IDEs, and plugins organized by tech stack. We've in
 <details>
 <summary><strong>Flutter & React Native</strong></summary>
 
-| **Tool**                  | **Description**                                                                                     | **Link**                                                   | **Icon**                                                                                       |
-|---------------------------|-----------------------------------------------------------------------------------------------------|------------------------------------------------------------|------------------------------------------------------------------------------------------------|
-| **Android Studio**        | Official IDE for Android development, also used for Flutter and React Native projects.              | [Download](https://developer.android.com/studio)           | <img src="https://developer.android.com/favicon.ico" alt="Android Studio" width="24" height="24"/>                                   |
-| **VS Code**               | IDE for Flutter and React Native with extensions like Dart and React Native Tools.                  | [Download](https://code.visualstudio.com/)                 | <img src="https://code.visualstudio.com/favicon.ico" alt="VS Code" width="24" height="24"/>                                          |
+| **Tool**                                                                 | **Description**                                                                                     | **Link**                                                   |
+|--------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------|------------------------------------------------------------|
+| <img src="https://developer.android.com/favicon.ico" alt="Android Studio" width="24" height="24"/> **Android Studio**        | Official IDE for Android development, also used for Flutter and React Native projects.              | [Download](https://developer.android.com/studio)           |
+| <img src="https://code.visualstudio.com/favicon.ico" alt="VS Code" width="24" height="24"/> **VS Code**               | IDE for Flutter and React Native with extensions like Dart and React Native Tools.                  | [Download](https://code.visualstudio.com/)                 |
+
 
 </details>
 
@@ -59,10 +61,10 @@ Below are recommended tools, IDEs, and plugins organized by tech stack. We've in
 <details>
 <summary><strong>Java</strong></summary>
 
-| **Tool**                  | **Description**                                                                                     | **Link**                                                   | **Icon**                                                                                       |
-|---------------------------|-----------------------------------------------------------------------------------------------------|------------------------------------------------------------|------------------------------------------------------------------------------------------------|
-| **IntelliJ IDEA Community Edition** | A robust, free IDE by JetBrains with excellent support for Java development.                 | [Download](https://www.jetbrains.com/idea/download/)       | <img src="https://www.jetbrains.com/favicon.ico" alt="IntelliJ IDEA" width="24" height="24"/>                                        |
-| **Eclipse**               | A popular, free IDE for Java with a variety of plugins available.                                  | [Download](https://www.eclipse.org/downloads/)             | <img src="https://upload.wikimedia.org/wikipedia/commons/8/87/Eclipse-Luna-Logo.svg" alt="Eclipse" width="24" height="24"/>          |
+| **Tool**                                                                 | **Description**                                                                                     | **Link**                                                   |
+|--------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------|------------------------------------------------------------|
+| <img src="https://www.jetbrains.com/favicon.ico" alt="IntelliJ IDEA" width="24" height="24"/> **IntelliJ IDEA Community Edition** | A robust, free IDE by JetBrains with excellent support for Java development.                 | [Download](https://www.jetbrains.com/idea/download/)       |
+| <img src="https://www.eclipse.org/favicon.ico" alt="Eclipse" width="24" height="24"/> **Eclipse**               | A popular, free IDE for Java with a variety of plugins available.                                  | [Download](https://www.eclipse.org/downloads/)             |
 
 </details>
 
@@ -71,10 +73,11 @@ Below are recommended tools, IDEs, and plugins organized by tech stack. We've in
 <details>
 <summary><strong>PHP</strong></summary>
 
-| **Tool**                  | **Description**                                                                                     | **Link**                                                   | **Icon**                                                                                       |
-|---------------------------|-----------------------------------------------------------------------------------------------------|------------------------------------------------------------|------------------------------------------------------------------------------------------------|
-| **PHPStorm (Student License)** | An advanced PHP IDE, free for students, known for its debugging and testing tools.        | [Download](https://www.jetbrains.com/phpstorm/download/)   | <img src="https://www.jetbrains.com/favicon.ico" alt="PHPStorm" width="24" height="24"/>                                             |
-| **NetBeans**              | A free IDE with good PHP support, suitable for web and desktop applications.                        | [Download](https://netbeans.apache.org/download/index.html) | <img src="https://upload.wikimedia.org/wikipedia/commons/9/98/Apache_NetBeans_Logo.svg" alt="NetBeans" width="24" height="24"/>      |
+| **Tool**                                                                     | **Description**                                                                                     | **Link**                                                   |
+|------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------|------------------------------------------------------------|
+| <img src="https://www.jetbrains.com/favicon.ico" alt="PHPStorm" width="24" height="24"/> **PHPStorm (Student License)** | An advanced PHP IDE, free for students, known for its debugging and testing tools.                 | [Download](https://www.jetbrains.com/phpstorm/download/)   |
+| <img src="https://upload.wikimedia.org/wikipedia/commons/9/98/Apache_NetBeans_Logo.svg" alt="NetBeans" width="24" height="24"/> **NetBeans**              | A free IDE with good PHP support, suitable for web and desktop applications.                        | [Download](https://netbeans.apache.org/download/index.html) |
+
 
 </details>
 
@@ -83,11 +86,12 @@ Below are recommended tools, IDEs, and plugins organized by tech stack. We've in
 <details>
 <summary><strong>Python</strong></summary>
 
-| **Tool**                  | **Description**                                                                                     | **Link**                                                   | **Icon**                                                                                       |
-|---------------------------|-----------------------------------------------------------------------------------------------------|------------------------------------------------------------|------------------------------------------------------------------------------------------------|
-| **PyCharm Community Edition** | Free version of PyCharm with support for Python and Django projects.                             | [Download](https://www.jetbrains.com/pycharm/download/)    | <img src="https://www.jetbrains.com/favicon.ico" alt="PyCharm" width="24" height="24"/>                                              |
-| **Jupyter Notebook**      | An open-source web application for Python, excellent for data science and machine learning.       | [Get Started](https://jupyter.org/install)                 | <img src="https://jupyter.org/assets/favicon.ico" alt="Jupyter" width="24" height="24"/>                                             |
-| **VS Code with Python Extensions** | Lightweight, extensible setup for Python development.                               | [Extensions](https://marketplace.visualstudio.com/items?itemName=ms-python.python) | <img src="https://code.visualstudio.com/favicon.ico" alt="VS Code" width="24" height="24"/>                                          |
+| **Tool**                                                                  | **Description**                                                                                     | **Link**                                                   |
+|---------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------|------------------------------------------------------------|
+| <img src="https://www.jetbrains.com/favicon.ico" alt="PyCharm" width="24" height="24"/> **PyCharm Community Edition** | Free version of PyCharm with support for Python and Django projects.                             | [Download](https://www.jetbrains.com/pycharm/download/)    |
+| <img src="https://jupyter.org/assets/favicon.ico" alt="Jupyter" width="24" height="24"/> **Jupyter Notebook**      | An open-source web application for Python, excellent for data science and machine learning.       | [Get Started](https://jupyter.org/install)                 |
+| <img src="https://code.visualstudio.com/favicon.ico" alt="VS Code" width="24" height="24"/> **VS Code with Python Extensions** | Lightweight, extensible setup for Python development.                               | [Extensions](https://marketplace.visualstudio.com/items?itemName=ms-python.python) |
+
 
 </details>
 
@@ -96,10 +100,11 @@ Below are recommended tools, IDEs, and plugins organized by tech stack. We've in
 <details>
 <summary><strong>.NET</strong></summary>
 
-| **Tool**                  | **Description**                                                                                     | **Link**                                                   | **Icon**                                                                                       |
-|---------------------------|-----------------------------------------------------------------------------------------------------|------------------------------------------------------------|------------------------------------------------------------------------------------------------|
-| **Visual Studio Community** | Free IDE for .NET development, fully integrated with C# support.                                  | [Download](https://visualstudio.microsoft.com/vs/community/) | <img src="https://visualstudio.microsoft.com/wp-content/uploads/2019/06/favicon.ico" alt="Visual Studio" width="24" height="24"/>     |
-| **Rider (Student License)** | IDE by JetBrains, free for students, with powerful .NET development features.                 | [Download](https://www.jetbrains.com/rider/download/)      | <img src="https://www.jetbrains.com/favicon.ico" alt="Rider" width="24" height="24"/>                                                |
+| **Tool**                                                                  | **Description**                                                                                     | **Link**                                                   |
+|---------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------|------------------------------------------------------------|
+| <img src="https://visualstudio.microsoft.com/wp-content/uploads/2021/10/Product-Icon.svg" alt="Visual Studio" width="24" height="24"/> **Visual Studio Community** | Free IDE for .NET development, fully integrated with C# support.                                  | [Download](https://visualstudio.microsoft.com/vs/community/) |
+| <img src="https://www.jetbrains.com/favicon.ico" alt="Rider" width="24" height="24"/> **Rider (Student License)** | IDE by JetBrains, free for students, with powerful .NET development features.                     | [Download](https://www.jetbrains.com/rider/download/)      |
+
 
 </details>
 
