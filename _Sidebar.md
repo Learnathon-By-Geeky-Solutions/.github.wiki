@@ -4,3 +4,4 @@
   - [Discord Activity](Discord-Activity)
   - [Soft Skills](Soft-Skills)
 - [Useful Tools](Useful-Tools) 
+- [Best Practices](Best-Practices) 
