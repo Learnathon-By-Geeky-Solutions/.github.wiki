@@ -18,10 +18,10 @@
 - 🛠️ **[Useful Tools](useful-tools)**  
   A curated list of tools and resources to streamline workflow and productivity.
 
-- 📐 **[Best Practices](#best-practices)**  
+- 📐 **[Best Practices](best-practices)**  
   Standard protocols to follow for efficiency and consistency.
 
-- 📜 **[Licensing Guidelines](#licensing-guidelines)**  
+- 📜 **[Licensing Guidelines](licensing-guidelines)**  
   Information on licensing policies to ensure proper use of resources and content.
 
 
