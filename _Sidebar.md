@@ -1,3 +1,4 @@
+# Table of Contents
 - [Home](Home)
 - [Communication Policy](Communication-Policy)
 - [Grading Policy Overview](Grading-Policy-Overview)
