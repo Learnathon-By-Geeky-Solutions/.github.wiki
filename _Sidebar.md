@@ -3,19 +3,19 @@
 - 🏠 **[Home](#home)**  
   Welcome to the core of our documentation and resources.
 
-- 📢 **[Communication Policy](#communication-policy)**  
+- 📢 **[Communication Policy](communication-policy)**  
   Guidelines for effective and respectful communication across our channels.
 
-- 📊 **[Grading Policy Overview](#grading-policy-overview)**  
+- 📊 **[Grading Policy Overview](grading-policy-overview)**  
   Insights into how grading will be structured and evaluated.
-  - ✅ **[Sonar Cloud](#sonar-cloud)**  
+  - ✅ **[Sonar Cloud](sonar-cloud)**  
     Track code quality, maintainability, and adherence to best practices through Sonar Cloud metrics.
-  - 💬 **[Discord Activity](#discord-activity)**  
+  - 💬 **[Discord Activity](discord-activity)**  
     Guidelines for engagement and contribution on Discord to foster collaboration.
-  - 🤝 **[Soft Skills](#soft-skills)**  
+  - 🤝 **[Soft Skills](soft-skills)**  
     Overview of essential interpersonal skills and how they impact evaluation.
 
-- 🛠️ **[Useful Tools](#useful-tools)**  
+- 🛠️ **[Useful Tools](useful-tools)**  
   A curated list of tools and resources to streamline workflow and productivity.
 
 - 📐 **[Best Practices](#best-practices)**  
