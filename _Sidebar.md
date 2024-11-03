@@ -7,7 +7,9 @@
 - 📊 **[Grading Policy Overview](grading-policy-overview)**  
   - ✅ **[Sonar Cloud](sonar-cloud)**  
   - 💬 **[Discord Activity](discord-activity)**  
-  - 🤝 **[Soft Skills](soft-skills)**  
+  - 🤝 **[Soft Skills](soft-skills)**
+  - ⭐ **[Bonus](Bonus-Scoring-Criteria)**
+
 
 - 🛠️ **[Useful Tools](useful-tools)**  
 
