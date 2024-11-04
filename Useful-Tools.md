@@ -26,7 +26,7 @@ Below are recommended tools, IDEs, and plugins organized by tech stack. We've in
 | <img src="https://code.visualstudio.com/favicon.ico" alt="VS Code" width="24" height="24"/> **VS Code**        | IDE with extensions for JavaScript, Node.js, and React development.                                | [Download](https://code.visualstudio.com/)                 |
 | <img src="https://www.mongodb.com/assets/images/global/favicon.ico" alt="MongoDB" width="24" height="24"/> **MongoDB Compass** | A graphical interface for MongoDB to view and analyze data.                                       | [Download](https://www.mongodb.com/try/download/compass)   |
 | <img src="https://voyager.postman.com/logo/postman-logo-icon-orange.svg" alt="Postman" width="24" height="24"/> **Postman**        | An API testing tool, useful for testing APIs in Express apps.                                      | [Download](https://www.postman.com/downloads/)             |
-| <img src="https://robomongo.org/static/favicon.ico" alt="Robo 3T" width="24" height="24"/> **Robo 3T**        | A free MongoDB GUI that is useful for managing MongoDB databases.                                   | [Download](https://robomongo.org/)                         |
+| <img src="https://spng.pinpng.com/pngs/s/511-5115996_3t-software-labs-acquires-robomongo-the-most-widely.png" alt="Robo 3T" width="24" height="24"/> **Robo 3T**        | A free MongoDB GUI that is useful for managing MongoDB databases.                                   | [Download](https://robomongo.org/)                         |
 
 </details>
 
@@ -37,7 +37,7 @@ Below are recommended tools, IDEs, and plugins organized by tech stack. We've in
 
 | **Tool**                                                                  | **Description**                                                                                     | **Link**                                                   |
 |---------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------|------------------------------------------------------------|
-| <img src="https://unity3d.com/favicon.ico" alt="Unity Hub" width="24" height="24"/> **Unity Hub**             | The official launcher for Unity with access to different Unity versions and projects.               | [Download](https://unity.com/download)                     |
+| <img src="https://cdn-icons-png.flaticon.com/512/5969/5969346.png" alt="Unity Hub" width="24" height="24"/> **Unity Hub**             | The official launcher for Unity with access to different Unity versions and projects.               | [Download](https://unity.com/download)                     |
 | <img src="https://www.jetbrains.com/favicon.ico" alt="Rider" width="24" height="24"/> **Rider (Student License)** | A powerful IDE by JetBrains, free for students, especially for Unity and C# development.         | [Download](https://www.jetbrains.com/rider/download/)      |
 | <img src="https://code.visualstudio.com/favicon.ico" alt="VS Code" width="24" height="24"/> **VS Code with Unity Debugger** | A free setup for Unity development using Visual Studio Code.                                       | [Download](https://marketplace.visualstudio.com/items?itemName=Unity.unity-debug) |
 
