@@ -17,4 +17,4 @@
 
 - 📜 **[Licensing Guidelines](licensing-guidelines)**  
 
-
+- 📜 **[F.A.Q](FAQ)**  
