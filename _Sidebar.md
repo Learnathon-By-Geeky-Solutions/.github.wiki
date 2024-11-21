@@ -16,5 +16,3 @@
 - 📐 **[Best Practices](best-practices)**  
 
 - 📜 **[Licensing Guidelines](licensing-guidelines)**  
-
-- 📜 **[F.A.Q](FAQ)**  
