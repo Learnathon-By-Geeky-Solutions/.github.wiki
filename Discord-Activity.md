@@ -15,13 +15,13 @@ The total XP earned by a participant or team throughout the event will determine
 
 | XP Range      | Approx. Level | Event Score (Out of 20) |
 |---------------|----------------|--------------------------|
-| 5000+ XP      | 12+            | 20                       |
-| 4000 - 4999   | 10 - 11        | 17                       |
-| 3000 - 3999   | 8 - 9          | 15                       |
-| 2000 - 2999   | 6 - 7          | 12                       |
-| 1000 - 1999   | 4 - 5          | 10                       |
-| 500 - 999     | 2 - 3          | 7                        |
-| Below 500     | 1              | 5                        |
+| 12000+ XP     | 12+            | 20                       |
+| 10000 - 10999 | 10 - 11        | 17                       |
+| 8000 - 8999   | 8 - 9          | 15                       |
+| 6000 - 6999   | 6 - 7          | 12                       |
+| 4000 - 4999   | 4 - 5          | 10                       |
+| 2000 - 2999   | 2 - 3          | 7                        |
+| Below 1000    | 1              | 5                        |
 
 # How XP Will Be Collected and Assigned
 
