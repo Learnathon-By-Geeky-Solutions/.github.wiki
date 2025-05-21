@@ -1,46 +1,75 @@
 # Participant Grading Criteria
 
-To ensure a fair and holistic evaluation, participant performance will be graded based on code quality, engagement, and soft skills. Below is the breakdown of each component and the grading formula.
+To ensure a fair and comprehensive evaluation, participants will be assessed based on technical execution, community engagement, and soft skills. Below is the breakdown of grading components and the formula used to calculate the final score.
 
-## Grading Components
+## Grading Breakdown
 
-### Code Quality (SonarCloud Analysis) – 50%
-We will use the SonarCloud default scanner to analyze each team’s codebase. Key metrics will include:
+| Component                          | Weight |
+|-----------------------------------|--------|
+| Code Quality (SonarCloud)         | 35%    |
+| Discord Activity (Arcane XP)      | 15%    |
+| Mentor Evaluation (Soft Skills)   | 50%    |
 
-- **Code coverage** (tests)
-- **Code complexity**
-- **Technical debt**
-- **Bug reports and vulnerabilities**
+---
 
-This metric will contribute **50%** of the final grade.
+## Evaluation Components
 
-### Discord Activity (Arcane Bot XP) – 20%
-Participants' engagement on the Discord server will be tracked using the Arcane bot. This score is based on:
+### 1. Code Quality – 35%
+**Tool Used:** SonarCloud
 
-- **Messages sent** in public channels/forums
-- **Participation in voice channels**
+Codebases will be analyzed using the default SonarCloud scanner. Evaluation criteria include:
 
-Arcane bot XP will contribute **20%** of the final grade.
+- **Code Coverage**: Quality and extent of unit/integration tests
+- **Code Complexity**: Maintainability and readability
+- **Technical Debt**: Efficiency of code and refactoring efforts
+- **Bugs & Vulnerabilities**: Number and severity of identified issues
 
-### Mentor Evaluation (Soft Skills) – 30%
-Mentors will evaluate each participant on:
+### 2. Discord Activity – 15%
+**Tool Used:** Arcane Bot
 
-- **Ownership**: Taking initiative and responsibility for tasks.
-- **Accountability**: Following through on commitments and deadlines.
-- **Teamwork and Collaboration**: Working well within the team.
-- **Adaptability and Learning**: How well they apply feedback and new skills.
+Participant engagement will be measured through:
 
-This evaluation will form **30%** of the final grade.
+- **Messages Sent**: In public channels and forums
+- **Voice Channel Participation**: Time spent in team discussions or mentoring sessions
 
+The Arcane XP score will be normalized for grading.
+
+### 3. Mentor Evaluation – 50%
+Mentors will assess participants based on soft skills and professionalism, including:
+
+- **Ownership**: Initiative and responsibility
+- **Accountability**: Meeting deadlines and commitments
+- **Teamwork**: Collaboration with team members
+- **Adaptability**: Responsiveness to feedback and continuous learning
+
+---
 
 ## Grading Formula
 
-**Final Grade** = (SonarCloud Score × 0.50) + (Arcane XP Score × 0.20) + (Mentor Evaluation Score × 0.30)
+**Final Score** = (SonarCloud Score × 0.35) + (Arcane XP Score × 0.15) + (Mentor Evaluation Score × 0.50)
 
 ### Example Calculation
-- **SonarCloud Score**: 85/100
-- **Arcane XP Score**: 70/100
-- **Mentor Evaluation Score**: 90/100
 
-**Final Grade** = (85 × 0.50) + (70 × 0.20) + (90 × 0.30)  
-**Final Grade** = 42.5 + 14 + 27 = **83.5**
+- **SonarCloud Score**: 85/100  
+- **Arcane XP Score**: 70/100  
+- **Mentor Evaluation Score**: 90/100  
+
+**Final Grade** = (85 × 0.35) + (70 × 0.15) + (90 × 0.50)  
+**Final Grade** = 29.75 + 10.5 + 45 = **85.25**
+
+---
+
+## Judge Evaluation Criteria
+
+In addition to the participant grading, judges will assess team submissions using the following rubric:
+
+| Criterion             | Description                                                                 | Weight |
+|-----------------------|-----------------------------------------------------------------------------|--------|
+| **Logging**           | Use of a structured and reliable logging system                             | 1×     |
+| **Code Architecture** | Quality and scalability of frontend/backend architecture                    | 4×     |
+| **Unit Tests**        | Presence and relevance of unit tests                                        | 1×     |
+| **Integrations**      | Number and usefulness of third-party integrations (e.g., Stripe, OAuth)     | 1×     |
+| **Documentation**     | Clarity and completeness of code and project documentation                  | 2×     |
+| **Version Control**   | Use of Git best practices, commit clarity, and effective branch management  | 3×     |
+
+Each criterion will be rated on a scale of **1 to 10**, then multiplied by its respective weight to contribute to the final judging score.
