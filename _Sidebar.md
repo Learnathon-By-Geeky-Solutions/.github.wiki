@@ -6,7 +6,6 @@
 
 - 📊 **[Grading Policy Overview](grading-policy-overview)**  
   - ✅ **[Sonar Cloud](sonar-cloud)**  
-  - 💬 **[Discord Activity](discord-activity)**  
   - ⭐ **[Bonus](Bonus-Scoring-Criteria)**
 
 
